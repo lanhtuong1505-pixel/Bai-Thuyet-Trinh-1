@@ -1,4 +1,3 @@
-# Bai-Thuyet-Trinh-1
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -43,7 +42,91 @@
       padding: 100px 80px;
       display: flex;
       flex-direction: column;
-      justify-content: flex-stem xin chia sẻ về một chủ đề rất gần gũi 
+      justify-content: flex-start;
+      align-items: center;
+      text-align: center;
+    }
+
+    section:nth-child(odd) {
+      background: linear-gradient(to bottom right, #e3f2fd, #fff);
+    }
+
+    section:nth-child(even) {
+      background: linear-gradient(to bottom right, #fff3e0, #ffe0b2);
+    }
+
+    h1 {
+      font-size: 2.6em;
+      color: #ff6f00;
+    }
+
+    h2 {
+      color: #1565c0;
+    }
+
+    p {
+      max-width: 900px;
+      line-height: 1.6;
+      font-size: 1.1em;
+      color: #263238;
+      text-align: justify;
+    }
+
+    img {
+      width: 400px;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Nút điều hướng */
+    .nav-buttons {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      display: flex;
+      gap: 10px;
+      z-index: 10;
+    }
+
+    .nav-buttons button {
+      background-color: #1565c0;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+
+    .nav-buttons button:hover {
+      background-color: #1976d2;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hiệu ứng tuyết -->
+  <script>
+    for (let i = 0; i < 40; i++) {
+      let snowflake = document.createElement("div");
+      snowflake.classList.add("snowflake");
+      snowflake.innerHTML = "❄";
+      snowflake.style.left = Math.random() * 100 + "vw";
+      snowflake.style.animationDuration = (5 + Math.random() * 5) + "s";
+      snowflake.style.fontSize = (10 + Math.random() * 15) + "px";
+      document.body.appendChild(snowflake);
+    }
+  </script>
+
+  <!-- Slides -->
+  <div class="slide-container" id="slides">
+    <section>
+      <h1>Vai Trò Của Kỹ Năng Mềm Đối Với Tuổi Trẻ</h1>
+      <img src="https://i.imgur.com/XE7T7hP.jpg" alt="Tuổi trẻ và kỹ năng mềm">
+      <p>
+        Kính chào quý thầy cô và các bạn, tôi là <b>Lành Quốc Tường</b>. Hôm nay, tôi xin chia sẻ về một chủ đề rất gần gũi 
         nhưng lại quyết định đến tương lai của chúng ta: <b>Vai trò của kỹ năng mềm đối với tuổi trẻ trong thời đại 4.0</b>.
         Trong xã hội hiện nay, chỉ giỏi kiến thức thôi chưa đủ. Thành công còn đến từ khả năng giao tiếp, làm việc nhóm, 
         ứng xử, quản lý cảm xúc và thích ứng nhanh với thay đổi – đó chính là kỹ năng mềm.
@@ -116,4 +199,3 @@
   </script>
 </body>
 </html>
-
