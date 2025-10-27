@@ -1,1 +1,0 @@
-# Bai-Thuyet-Trinh-1
